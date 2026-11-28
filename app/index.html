@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth Ledger — the household budget planner</title>
+<meta name="description" content="Hearth Ledger is a household budget planner that runs entirely in your browser: income and expenses, a working calculator, savings goals and plain budgeting guidance — with example figures for one family, ready to replace with your own.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <svg class="brand-mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect x="2" y="14" width="28" height="16" rx="2" fill="#1f4d3a"/><path d="M4 14 L16 4 L28 14 Z" fill="#c65a2e"/><rect x="13" y="20" width="6" height="10" fill="#f7f2e8"/></svg>
+    <span class="brand-name">Hearth Ledger</span>
+    <span class="brand-tag">the household budget planner</span>
+  </a>
+  <nav class="topnav" aria-label="Main navigation">
+    <a href="#/">Dashboard</a>
+    <a href="#/planner">Planner</a>
+    <a href="#/categories">Categories</a>
+    <a href="#/goals">Goals</a>
+    <a href="#/guide">Guide</a>
+  </nav>
+  <div class="pill">Left to give a job: <strong id="pill-left">$73</strong></div>
+</header>
+
+<main id="view" class="wrap"></main>
+
+<footer class="wrap foot">
+  <p><strong>Hearth Ledger</strong> — an original household budget planner. It runs
+  entirely from its own files, with no account and no network: the figures shown
+  are an example household's, and nothing you type leaves your browser.</p>
+  <p class="fine">Example figures are labelled as such throughout. Reference figures in the
+  Guide are rounded averages with their sources named on the page.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
